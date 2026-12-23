@@ -1,0 +1,4 @@
+gradio>=5.50,<6
+pillow
+torch
+transformers>=5,<6
