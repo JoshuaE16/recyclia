@@ -2,6 +2,8 @@
 
 Sube una foto de un residuo y te dice en qué contenedor va, según los colores que se usan en Cataluña.
 
+> **In English:** upload a photo of a piece of waste and Recyclia tells you which recycling bin it goes in, using Catalonia's colour system. It combines a pretrained EfficientNet-B0 model, which I did not train, with my own mapping from detected objects to bins and a Gradio interface. On 2,527 TrashNet photos it answers 33% of the time and is right in 78% of those answers; otherwise it says it is not sure. The interface is in Catalan.
+
 ![Ilustración de Recyclia: cinco contenedores de colores con un residuo sobre cada uno](docs/portada.png)
 
 ![Recyclia clasifica una botella de plástico en el contenedor amarillo](docs/captura-groc.png)
